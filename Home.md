@@ -4,5 +4,5 @@
 
 ### 目录
 1. [使用方法](https://github.com/YouLanjie/game-1/wiki/1%E3%80%81%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-2. [更新日志]()
+2. [更新日志](https://github.com/YouLanjie/game-1/wiki/2%E3%80%81%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 3. [让此程序在cmd上运行？]()
