@@ -1,4 +1,1 @@
-|位置|内容|
-|:---:|:---:|
-|头文件|将`#include <unistd>`改为`#include <windows>`|
-|源文件|将`cls()`的`system("clear");`改为`system("cls");`|
+抱歉，此程序由于`size()`函数的原因，暂时无法通过简单的修改让程序在windows下运行。
