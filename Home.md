@@ -1,6 +1,6 @@
 ## Welcome to wiki!
 * 注意，这个项目并没有很高的可玩性
-* 这个程序也不能在_Windows_的终端中正常运行，需要修改
+* 这个程序也不能在*Windows*的终端中正常运行，需要修改
 
 ### 目录
 1. [使用方法](https://github.com/YouLanjie/game-1/wiki/1%E3%80%81%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
